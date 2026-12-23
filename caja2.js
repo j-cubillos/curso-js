@@ -1,13 +1,14 @@
 let productos = [
-    {nombre: "Empanada", precio: 2000 },
-    {nombre: "Gaseosa", precio: 3500 },
-    {nombre: "Papa rellena", precio: 1500 }
+    {nombre: "Empanada", precio: 2000, cantidad: 3 },
+    {nombre: "Gaseosa", precio: 3500, cantidad: 2 },
+    {nombre: "Papa rellena", precio: 1500, cantidad: 4 },
+    {nombre: "Marranita", precio: 5000, cantidad: 1 }
 ];
 
 let total = 0;
 for (let producto of productos) {
-    console.log(producto.nombre + ": " + producto.precio);
-    total = total + producto.precio;
+    console.log(producto.nombre + " x" + producto.cantidad + ": " + producto.precio * producto.cantidad);
+    total = total + producto.precio * producto.cantidad;
 }
 
 console.log("Total: " + total);
