@@ -5,10 +5,13 @@ let productos = [
     {nombre: "Marranita", precio: 5000, cantidad: 1 }
 ];
 
-let total = 0;
-for (let producto of productos) {
-    console.log(producto.nombre + " x" + producto.cantidad + ": " + producto.precio * producto.cantidad);
-    total = total + producto.precio * producto.cantidad;
+function calcularTotal(lista) {
+    let total = 0;
+    for (let producto of lista) {
+        console.log(producto.nombre + " x" + producto.cantidad + ": " + producto.precio * producto.cantidad);
+        total = total + producto.precio * producto.cantidad;
+    }
+    return total;
 }
 
-console.log("Total: " + total);
+console.log("Total: " + calcularTotal(productos)); 
