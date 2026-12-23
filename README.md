@@ -1,0 +1,12 @@
+# curso-js
+
+Mis primeros ejercicios de JavaScript, aprendiendo programación desde cero.
+
+## Proyectos
+
+- `caja.js`: caja registradora básica con lista de precios y cálculo de vuelto.
+- `caja2.js`: caja con objetos (nombre y precio de cada producto).
+
+## Cómo ejecutarlos
+
+Con Node.js instalado: `node caja.js`
