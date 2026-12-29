@@ -10,6 +10,7 @@ Mis primeros ejercicios de JavaScript, aprendiendo programación desde cero.
 - `caja4.js`: transformar listas con `map` (subtotales, nombres y precios rebajados)
 - `caja5.js`: combinar `filter` y `map` en una misma lista.
 - `caja6.js`: sumar listas con `reduce` (total, unidades y total filtrado)
+- `cajaFinal.js`: mini proyecto final con total, descuento, valor a pagar y vuelto.
 
 ## Cómo ejecutarlos
 
